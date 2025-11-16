@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking - Shri Kashi Vishwanatheshwara Temple</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+    body { background:#0b1c2c; color:#fff; line-height:1.6; }
+    a { color:#f9c74f; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    header { background:#162447; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; }
+    header h1 { color:#f9c74f; font-size:24px; }
+    nav ul { list-style:none; display:flex; gap:20px; }
+    nav ul li { display:inline; }
+    .hero { position: relative; background: url('images/hero.jpg') no-repeat center center/cover; height: 50vh; display:flex; justify-content:center; align-items:center; text-align:center; margin-bottom: 30px; }
+    .hero::after { content:""; position:absolute; top:0; left:0; right:0; bottom:0; background: rgba(0,0,0,0.5); }
+    .hero-content { position: relative; color:#fff; }
+    .hero-content h2 { font-size:40px; color:#f9c74f; margin-bottom:10px; }
+    .hero-content p { font-size:18px; font-style:italic; }
+    .container { max-width:1200px; margin:0 auto; padding:20px; }
+    .main-content h2 { color:#f9c74f; margin-bottom:15px; text-align:center; }
+    .main-content form { display:flex; flex-direction:column; gap:15px; max-width:500px; margin:0 auto; }
+    .main-content input, .main-content select, .main-content textarea { padding:10px; border-radius:5px; border:none; }
+    .main-content button { background:#f9c74f; border:none; padding:10px; border-radius:5px; color:#000; cursor:pointer; font-weight:bold; }
+    .main-content button:hover { background:#ffda65; }
+    footer { text-align:center; padding:20px; background: rgba(0,0,0,0.7); color:#f9c74f; margin-top:40px; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Shri Kashi Vishwanatheshwara Temple</h1>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="poojas.html">Poojas</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Booking / Pooja Registration</h2>
+        <p>Reserve your spot for poojas and ceremonies online</p>
+    </div>
+</section>
+
+<div class="container">
+    <div class="main-content">
+        <h2>Book a Pooja</h2>
+        <form action="#" method="post">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+            <input type="text" name="address" placeholder="Address / Street" required>
+            <input type="text" name="city" placeholder="City" required>
+
+            <select name="pooja" required>
+                <option value="">Select Pooja</option>
+                <option value="rudrabhisheka">Rudrabhisheka</option>
+                <option value="homa">Homa</option>
+                <option value="108lingas">108 Lingas Abhisheka</option>
+                <option value="vishesha">Vishesha Pooja Mahotsava</option>
+                <option value="ganapati">Ganapati Pooja</option>
+                <option value="navagraha">Navagraha Pooja</option>
+                <option value="saraswati">Saraswati Pooja</option>
+            </select>
+
+            <label for="pooja-date" style="color:#fff;">Select Date of Pooja</label>
+            <input type="date" name="pooja-date" id="pooja-date" required>
+
+            <label for="pooja-time" style="color:#fff;">Select Time of Pooja</label>
+            <input type="time" name="pooja-time" id="pooja-time" required>
+
+            <select name="payment-method" required>
+                <option value="">Select Payment Method</option>
+                <option value="online">Online Payment</option>
+                <option value="cash">Cash at Temple</option>
+                <option value="upi">UPI / QR Code</option>
+            </select>
+
+            <textarea name="message" placeholder="Additional Notes (optional)"></textarea>
+            <button type="submit">Submit Booking</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    &copy; 2025 Shri Kashi Vishwanatheshwara Temple. All Rights Reserved.
+</footer>
+
+</body>
+</html>
